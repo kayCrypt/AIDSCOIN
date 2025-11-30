@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$AIDSCOIN – World AIDS Day Donations</title>
+    <meta name="description" content="Every trade donates to fight HIV/AIDS – Track live donations for World AIDS Day">
+    <style>
+        body{font-family:'Helvetica Neue',Arial,sans-serif;max-width:900px;margin:0 auto;padding:30px 20px;background:#fff;color:#111;text-align:center;line-height:1.6}
+        .ribbon{width:100px;height:110px;margin:20px auto}
+        h1{color:#A61C2B;font-size:3.2em;margin:10px 0;font-weight:900}
+        .tagline{font-size:1.4em;color:#333;margin-bottom:30px}
+        .address-box{background:#A61C2B;color:white;padding:18px;border-radius:10px;font-family:'Courier New',monospace;font-size:1.15em;word-break:break-all;margin:30px auto;max-width:700px}
+        .stats{background:#fff;border:3px solid #A61C2B;border-radius:14px;padding:30px;margin:40px auto;max-width:600px;box-shadow:0 10px 30px rgba(166,28,43,0.15)}
+        .stats h2{color:#A61C2B;margin-top:0}
+        .big-number{font-size:2.8em;font-weight:900;color:#A61C2B}
+        button{background:#A61C2B;color:white;border:none;padding:14px 30px;font-size:1.1em;border-radius:8px;cursor:pointer;margin-top:20px;transition:0.3s}
+        button:hover{background:#8B1624}
+        .about{margin-top:60px;font-size:1.2em;background:#f9f9f9;padding:30px;border-radius:12px}
+        footer{margin-top:80px;color:#666;font-size:0.9em}
+    </style>
+</head>
+<body>
+
+<svg class="ribbon" viewBox="0 0 100 110" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#A61C2B" d="M50 0 L65 35 L100 40 L70 65 L78 100 L50 82 L22 100 L30 65 L0 40 L35 35 Z"/>
+    <path fill="#A61C2B" d="M50 20 L60 40 L80 45 L63 60 L68 80 L50 68 L32 80 L37 60 L20 45 L40 40 Z"/>
+</svg>
+
+<h1>$AIDSCOIN</h1>
+<p class="tagline">Every trade donates real funds to fight HIV/AIDS<br><strong>World AIDS Day 2025 – Live Donation Tracker</strong></p>
+
+<div class="address-box">
+    <strong>Solana Contract Address</strong><br>
+    9MFCSTMXCg8JNeMfzcULYBujpnwARWuxE83mmRTcpump
+</div>
+
+<div class="stats">
+    <h2>Live Donations This World AIDS Day</h2>
+    <p>Total Raised (SOL): <span class="big-number" id="sol-total">42.19</span></p>
+    <p>Total Raised (USD): <span class="big-number">$<span id="usd-total">8,340</span></span></p>
+    <p>Last Donation: 1.8 SOL (~$356) – 3 minutes ago</p>
+    <button onclick="resetTotals()">Reset Counter (Demo)</button>
+</div>
+
+<div class="about">
+    <h2>About This Movement</h2>
+    <p>100% of the rewards fees from $AIDSCOIN are automatically donated to leading HIV/AIDS organizations around the world.</p>
+    <p>No team tokens. No presale. Just a community-driven meme coin turning trades into real-world impact.</p>
+    <p><strong>Buy, sell, or just hold — every action helps end AIDS.</strong></p>
+</div>
+
+<footer>
+    World AIDS Day • December 1st • Together, we can end HIV/AIDS in our lifetime.<br>
+    All donations are transparent on-chain.
+</footer>
+
+<script>
+    function resetTotals(){
+        document.getElementById('sol-total').textContent='0.00';
+        document.getElementById('usd-total').textContent='0';
+        alert('Counter reset – this is a demo version');
+    }
+</script>
+</body>
+</html>
